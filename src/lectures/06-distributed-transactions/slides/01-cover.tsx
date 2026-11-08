@@ -33,10 +33,7 @@ export function Lecture06DistributedTransactionsSlide01Cover() {
                 >
                     <div css={{ padding: theme.spacings.half }}>
                         <strong>Иллюстрация будет здесь</strong>
-                        <p>
-                            Клиент оформляет покупку; отдельные сервисы отвечают
-                            за заказ, оплату и доставку.
-                        </p>
+                        <p>Клиент оформляет покупку; отдельные сервисы отвечают за заказ, оплату и доставку.</p>
                     </div>
                 </div>
                 <div css={{ padding: theme.spacings.half }}>

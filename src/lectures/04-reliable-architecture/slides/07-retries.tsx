@@ -20,12 +20,7 @@ export function Lecture04ReliableArchitectureSlide07Retries() {
                     theme.backgrounds.gradient('light')
                 ]}
             >
-                <Panel
-                    css={[
-                        { gridColumn: '1 / 3', gridRow: '3 / 5', margin: 4 },
-                        theme.backgrounds.gradient('accent-1')
-                    ]}
-                />
+                <Panel css={[{ gridColumn: '1 / 3', gridRow: '3 / 5', margin: 4 }, theme.backgrounds.gradient('accent-1')]} />
                 <Panel
                     css={[
                         {
@@ -54,10 +49,7 @@ export function Lecture04ReliableArchitectureSlide07Retries() {
                     }}
                 >
                     <p>Используют при единичных временных ошибках</p>
-                    <p>
-                        При общем сбое повторы удваивают нагрузку на уже больную
-                        систему
-                    </p>
+                    <p>При общем сбое повторы удваивают нагрузку на уже больную систему</p>
                 </div>
                 <div
                     css={{
@@ -68,14 +60,9 @@ export function Lecture04ReliableArchitectureSlide07Retries() {
                     }}
                 >
                     <p>
-                        <strong>
-                            Повторяйте только временные ошибки и только
-                            идемпотентные операции
-                        </strong>
+                        <strong>Повторяйте только временные ошибки и только идемпотентные операции</strong>
                     </p>
-                    <p>
-                        Ограничьте число попыток и добавьте случайную задержку
-                    </p>
+                    <p>Ограничьте число попыток и добавьте случайную задержку</p>
                 </div>
                 <img
                     src={retriesImage}

@@ -28,10 +28,7 @@ export function Lecture03DistributedSystemsSlide08ReduceCoordination() {
                     }}
                 >
                     <h1>Как организовать согласование</h1>
-                    <p>
-                        Часть решений можно принимать локально и объединять
-                        позже. Для других нужен общий протокол консенсуса.
-                    </p>
+                    <p>Часть решений можно принимать локально и объединять позже. Для других нужен общий протокол консенсуса.</p>
                 </div>
                 <div
                     css={{
@@ -42,12 +39,7 @@ export function Lecture03DistributedSystemsSlide08ReduceCoordination() {
                         margin: 0
                     }}
                 >
-                    <Panel
-                        css={[
-                            { gridColumn: '1', gridRow: '1 / 5', margin: 4 },
-                            theme.backgrounds.gradient('accent-1')
-                        ]}
-                    />
+                    <Panel css={[{ gridColumn: '1', gridRow: '1 / 5', margin: 4 }, theme.backgrounds.gradient('accent-1')]} />
                     <Panel
                         css={[
                             {
@@ -90,10 +82,7 @@ export function Lecture03DistributedSystemsSlide08ReduceCoordination() {
                         }}
                     >
                         <h2>UUID</h2>
-                        <p>
-                            Узлы создают идентификаторы локально; риск
-                            совпадения крайне мал.
-                        </p>
+                        <p>Узлы создают идентификаторы локально; риск совпадения крайне мал.</p>
                     </div>
                     <div
                         css={{
@@ -128,10 +117,7 @@ export function Lecture03DistributedSystemsSlide08ReduceCoordination() {
                         }}
                     >
                         <h2>CRDT</h2>
-                        <p>
-                            Независимые изменения автоматически сливаются по
-                            заданным правилам.
-                        </p>
+                        <p>Независимые изменения автоматически сливаются по заданным правилам.</p>
                     </div>
                 </div>
             </Panel>

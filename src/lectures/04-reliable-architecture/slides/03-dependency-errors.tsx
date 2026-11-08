@@ -22,10 +22,7 @@ export function Lecture04ReliableArchitectureSlide03DependencyErrors() {
             >
                 <div css={{ padding: theme.spacings.half, flex: 1 }}>
                     <h1>Зависимость отвечает ошибкой</h1>
-                    <p>
-                        Наш сервис должен быть готов к тому, что зависимые
-                        сервисы могут ответить на его вызовы ошибкой.
-                    </p>
+                    <p>Наш сервис должен быть готов к тому, что зависимые сервисы могут ответить на его вызовы ошибкой.</p>
                 </div>
                 <div
                     css={{
@@ -45,12 +42,7 @@ export function Lecture04ReliableArchitectureSlide03DependencyErrors() {
                             theme.backgrounds.gradient('accent-1')
                         ]}
                     />
-                    <Panel
-                        css={[
-                            { gridColumn: '1 / 3', gridRow: '3', margin: 8 },
-                            theme.backgrounds.gradient('accent-2')
-                        ]}
-                    />
+                    <Panel css={[{ gridColumn: '1 / 3', gridRow: '3', margin: 8 }, theme.backgrounds.gradient('accent-2')]} />
                     <img
                         src={illustration}
                         alt="Сервер-персонаж запускает бумажный самолётик с надписью 500."
@@ -76,9 +68,7 @@ export function Lecture04ReliableArchitectureSlide03DependencyErrors() {
                         <h2>Что ожидаем</h2>
                         <ul>
                             <li>Отказывает понятной ошибкой</li>
-                            <li>
-                                Использует альтернативы: кэш или SMS вместо push
-                            </li>
+                            <li>Использует альтернативы: кэш или SMS вместо push</li>
                             <li>Пропускает необязательную часть работы</li>
                         </ul>
                     </div>
@@ -93,9 +83,7 @@ export function Lecture04ReliableArchitectureSlide03DependencyErrors() {
                         <h2>Как бывает</h2>
                         <ul>
                             <li>портит данные</li>
-                            <li>
-                                забивает ресурсы и деградируют соседние функции
-                            </li>
+                            <li>забивает ресурсы и деградируют соседние функции</li>
                         </ul>
                     </div>
                 </div>

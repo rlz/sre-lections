@@ -33,8 +33,7 @@ export function Lecture02FailuresAndReliabilityPrinciplesSlide04Levers() {
             title: 'Быстрее восстановление',
             text: 'Раньше заметить проблему и быстрее восстановить работу сервиса.',
             image: redRoom,
-            imageAlt:
-                'Команда с нашим студентом устраняет сбой в комнате реагирования на сбой',
+            imageAlt: 'Команда с нашим студентом устраняет сбой в комнате реагирования на сбой',
             background: 'accent-3' as const,
             backgroundColumn: '3',
             inset: 12
@@ -87,71 +86,57 @@ export function Lecture02FailuresAndReliabilityPrinciplesSlide04Levers() {
                 >
                     <h1>Три способа улучшать надёжность</h1>
                 </div>
-                {panels.map(
-                    ({ number, background, backgroundColumn, inset }) => (
-                        <Panel
-                            key={`background-${number}`}
-                            css={[
-                                {
-                                    gridColumn: backgroundColumn,
-                                    gridRow: '2',
-                                    margin: inset
-                                },
-                                theme.backgrounds.gradient(background)
-                            ]}
-                        />
-                    )
-                )}
-                {panels.map(
-                    (
-                        { number, title, text, image, imageAlt, inset },
-                        index
-                    ) => (
-                        <div
-                            key={number}
-                            css={{
-                                gridColumn: `${index + 1}`,
+                {panels.map(({ number, background, backgroundColumn, inset }) => (
+                    <Panel
+                        key={`background-${number}`}
+                        css={[
+                            {
+                                gridColumn: backgroundColumn,
                                 gridRow: '2',
+                                margin: inset
+                            },
+                            theme.backgrounds.gradient(background)
+                        ]}
+                    />
+                ))}
+                {panels.map(({ number, title, text, image, imageAlt, inset }, index) => (
+                    <div
+                        key={number}
+                        css={{
+                            gridColumn: `${index + 1}`,
+                            gridRow: '2',
+                            display: 'flex',
+                            margin: inset,
+                            flexDirection: 'column',
+                            color: index === 2 ? theme.colors.textDark : undefined
+                        }}
+                    >
+                        <img src={image} alt={imageAlt} css={illustrationCss} />
+                        <div
+                            css={{
+                                flex: 1,
+                                padding: theme.spacings.tight,
                                 display: 'flex',
-                                margin: inset,
-                                flexDirection: 'column',
-                                color:
-                                    index === 2
-                                        ? theme.colors.textDark
-                                        : undefined
+                                justifyContent: 'space-between',
+                                alignItems: 'flex-start',
+                                flexDirection: 'column'
                             }}
                         >
-                            <img
-                                src={image}
-                                alt={imageAlt}
-                                css={illustrationCss}
-                            />
-                            <div
-                                css={{
-                                    flex: 1,
-                                    padding: theme.spacings.tight,
-                                    display: 'flex',
-                                    justifyContent: 'space-between',
-                                    alignItems: 'flex-start',
-                                    flexDirection: 'column'
-                                }}
-                            >
-                                <div css={numberCss}>{number}</div>
-                                <div>
-                                    <h2
-                                        css={{
-                                            margin: 0,
-                                            fontSize: '1.2em !important'
-                                        }}
-                                    >
-                                        {title}
-                                    </h2>
-                                    <p css={{ margin: 0 }}>{text}</p>
-                                </div>
+                            <div css={numberCss}>{number}</div>
+                            <div>
+                                <h2
+                                    css={{
+                                        margin: 0,
+                                        fontSize: '1.2em !important'
+                                    }}
+                                >
+                                    {title}
+                                </h2>
+                                <p css={{ margin: 0 }}>{text}</p>
                             </div>
                         </div>
-                    )
-                )}
+                    </div>
+                ))}
             </Panel>
         </LectureContentSlide>
     )

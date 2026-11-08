@@ -9,11 +9,7 @@ type LectureContentSlideProps = {
     children: ReactNode
 }
 
-export function LectureContentSlide({
-    number,
-    css: slideCss,
-    children
-}: LectureContentSlideProps) {
+export function LectureContentSlide({ number, css: slideCss, children }: LectureContentSlideProps) {
     const theme = useSlidesTheme()
     const content = css({
         display: 'flex',
@@ -27,11 +23,7 @@ export function LectureContentSlide({
             headerRight={`Лекция ${number}`}
             footerLeft={null}
             footerRight={<SlideNumber />}
-            css={[
-                theme.backgrounds.solid('neutral'),
-                theme.typography,
-                slideCss
-            ]}
+            css={[theme.backgrounds.solid('neutral'), theme.typography, slideCss]}
         >
             <div css={content}>{children}</div>
         </DecoratedSlide>

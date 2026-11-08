@@ -29,10 +29,6 @@ export const slides = [
     <Lecture02FailuresAndReliabilityPrinciplesSlide11BlackSwan key="11-black-swan" />,
     <Lecture02FailuresAndReliabilityPrinciplesSlide12Antifragility key="12-antifragility" />,
     <Lecture02FailuresAndReliabilityPrinciplesSlide13BlamelessCulture key="13-blameless-culture" />,
-    <LectureClosingSlide
-        key="14-closing"
-        number={2}
-        illustration={closingIllustration}
-    />,
+    <LectureClosingSlide key="14-closing" number={2} illustration={closingIllustration} />,
     <LectureFeedbackSlide key="15-feedback" number={2} />
 ]

@@ -33,10 +33,7 @@ export function Lecture03DistributedSystemsSlide07SilenceIsNotAnAnswer() {
                 >
                     <div css={{ padding: theme.spacings.half }}>
                         <h1>Проблема таймаута</h1>
-                        <p>
-                            Если ответа нет, узел-отправитель не знает, на каком
-                            этапе всё остановилось.
-                        </p>
+                        <p>Если ответа нет, узел-отправитель не знает, на каком этапе всё остановилось.</p>
                     </div>
                     <img
                         src={unsureServer}
@@ -65,24 +62,9 @@ export function Lecture03DistributedSystemsSlide07SilenceIsNotAnAnswer() {
                         margin: 4
                     }}
                 >
-                    <Panel
-                        css={[
-                            { gridColumn: '1', gridRow: '1 / 4' },
-                            theme.backgrounds.gradient('accent-1')
-                        ]}
-                    />
-                    <Panel
-                        css={[
-                            { gridColumn: '1', gridRow: '2 / 4', margin: 4 },
-                            theme.backgrounds.gradient('accent-2')
-                        ]}
-                    />
-                    <Panel
-                        css={[
-                            { gridColumn: '1', gridRow: '3', margin: 8 },
-                            theme.backgrounds.gradient('accent-3')
-                        ]}
-                    />
+                    <Panel css={[{ gridColumn: '1', gridRow: '1 / 4' }, theme.backgrounds.gradient('accent-1')]} />
+                    <Panel css={[{ gridColumn: '1', gridRow: '2 / 4', margin: 4 }, theme.backgrounds.gradient('accent-2')]} />
+                    <Panel css={[{ gridColumn: '1', gridRow: '3', margin: 8 }, theme.backgrounds.gradient('accent-3')]} />
                     <div
                         css={{
                             gridColumn: '1',

@@ -6,8 +6,7 @@ export const lecture03DistributedSystems: Lecture = {
     id: 'distributed-systems',
     number: 3,
     title: 'Распределённые системы',
-    summary:
-        'CAP/PACELC и практические компромиссы распределённой архитектуры.',
+    summary: 'CAP/PACELC и практические компромиссы распределённой архитектуры.',
     duration: '90 минут',
     status: 'available',
     Notes: Lecture03DistributedSystemsNotes,

@@ -6,8 +6,7 @@ export const lecture01ReliabilityBasics: Lecture = {
     id: 'reliability-basics',
     number: 1,
     title: 'Основы надёжности',
-    summary:
-        'Что такое надёжность и доступность, почему их измеряют и от чего они зависят.',
+    summary: 'Что такое надёжность и доступность, почему их измеряют и от чего они зависят.',
     duration: '90 минут',
     status: 'available',
     Notes: Lecture01ReliabilityBasicsNotes,

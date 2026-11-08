@@ -44,9 +44,7 @@ export function LectureFeedbackSlide({ number }: LectureFeedbackSlideProps) {
                         }
                     ]}
                 >
-                    <h1 css={{ margin: 0 }}>
-                        Поделитесь впечатлениями о лекции
-                    </h1>
+                    <h1 css={{ margin: 0 }}>Поделитесь впечатлениями о лекции</h1>
                 </Panel>
                 <div
                     css={{

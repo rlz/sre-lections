@@ -52,10 +52,8 @@ export function Lecture02FailuresAndReliabilityPrinciplesSlide07Recovery() {
                     >
                         <h1>Быстро восстановиться</h1>
                         <p>
-                            На каждый из перечисленных этапов тратится время.
-                            При этом ошибочно представлять процесс как линейный.
-                            Можно устранить сбой, не найдя причину, а работать с
-                            последствиями — ещё не устранив сбой.
+                            На каждый из перечисленных этапов тратится время. При этом ошибочно представлять процесс как линейный. Можно
+                            устранить сбой, не найдя причину, а работать с последствиями — ещё не устранив сбой.
                         </p>
                     </div>
                     <img
@@ -79,9 +77,7 @@ export function Lecture02FailuresAndReliabilityPrinciplesSlide07Recovery() {
                             gridRow: '2',
                             margin: 4
                         },
-                        theme.backgrounds.gradient(
-                            colord(theme.colors.neutral).lighten(0.92).toHex()
-                        )
+                        theme.backgrounds.gradient(colord(theme.colors.neutral).lighten(0.92).toHex())
                     ]}
                 />
                 <Panel

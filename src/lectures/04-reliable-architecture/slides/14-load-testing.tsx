@@ -20,12 +20,7 @@ export function Lecture04ReliableArchitectureSlide14LoadTesting() {
                     theme.backgrounds.gradient('light')
                 ]}
             >
-                <Panel
-                    css={[
-                        { gridColumn: '1 / 3', gridRow: '3', margin: 4 },
-                        theme.backgrounds.gradient('accent-1')
-                    ]}
-                />
+                <Panel css={[{ gridColumn: '1 / 3', gridRow: '3', margin: 4 }, theme.backgrounds.gradient('accent-1')]} />
                 <Panel
                     css={[
                         {
@@ -56,18 +51,9 @@ export function Lecture04ReliableArchitectureSlide14LoadTesting() {
                 >
                     <h2>Нагрузочный тест проверяет три режима</h2>
                     <ol>
-                        <li>
-                            Рабочий максимум: система выполняет расчётную
-                            нагрузку
-                        </li>
-                        <li>
-                            Пик в 3–5 раз выше: система ограничивает нагрузку и
-                            отказывает предсказуемо
-                        </li>
-                        <li>
-                            Возврат к норме: сервис восстанавливается за
-                            приемлемое время
-                        </li>
+                        <li>Рабочий максимум: система выполняет расчётную нагрузку</li>
+                        <li>Пик в 3–5 раз выше: система ограничивает нагрузку и отказывает предсказуемо</li>
+                        <li>Возврат к норме: сервис восстанавливается за приемлемое время</li>
                     </ol>
                 </div>
                 <div
@@ -77,10 +63,7 @@ export function Lecture04ReliableArchitectureSlide14LoadTesting() {
                         padding: theme.spacings.half
                     }}
                 >
-                    <p>
-                        Проверьте запуск под нагрузкой: кэш может быть пуст,
-                        инициализация — медленной
-                    </p>
+                    <p>Проверьте запуск под нагрузкой: кэш может быть пуст, инициализация — медленной</p>
                 </div>
                 <div
                     css={{

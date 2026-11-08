@@ -16,12 +16,7 @@ export function Lecture04ReliableArchitectureSlide13AnomalousLoad() {
                 }}
             >
                 <Panel css={{ gridRow: '1 / 4', gridColumn: '1 / 3' }} />
-                <Panel
-                    css={[
-                        { gridRow: '2 / 4', gridColumn: '1 / 3', margin: 4 },
-                        theme.backgrounds.gradient('neutral')
-                    ]}
-                />
+                <Panel css={[{ gridRow: '2 / 4', gridColumn: '1 / 3', margin: 4 }, theme.backgrounds.gradient('neutral')]} />
                 <div
                     css={{
                         gridRow: '1',
@@ -43,8 +38,7 @@ export function Lecture04ReliableArchitectureSlide13AnomalousLoad() {
                         margin: 8
                     }}
                 >
-                    Под аномальной нагрузкой сервис должен отказывать
-                    контролируемо
+                    Под аномальной нагрузкой сервис должен отказывать контролируемо
                 </div>
                 <Panel
                     css={[
@@ -59,8 +53,7 @@ export function Lecture04ReliableArchitectureSlide13AnomalousLoad() {
                         theme.backgrounds.gradient('accent-1')
                     ]}
                 >
-                    Ограничьте частоту запросов и размер очереди, пока ресурсы
-                    ещё доступны
+                    Ограничьте частоту запросов и размер очереди, пока ресурсы ещё доступны
                 </Panel>
                 <Panel
                     css={[
@@ -75,8 +68,7 @@ export function Lecture04ReliableArchitectureSlide13AnomalousLoad() {
                         theme.backgrounds.gradient('accent-2')
                     ]}
                 >
-                    После восстановления удалите работу, которая уже потеряла
-                    смысл
+                    После восстановления удалите работу, которая уже потеряла смысл
                 </Panel>
                 <div
                     css={{
@@ -90,8 +82,7 @@ export function Lecture04ReliableArchitectureSlide13AnomalousLoad() {
                         margin: 8
                     }}
                 >
-                    Например, не отправляйте временный пароль после истечения
-                    его срока
+                    Например, не отправляйте временный пароль после истечения его срока
                 </div>
             </div>
         </LectureContentSlide>

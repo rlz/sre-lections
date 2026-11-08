@@ -21,12 +21,7 @@ export function Lecture04ReliableArchitectureSlide09StartupAndReconnect() {
                     theme.backgrounds.gradient('light')
                 ]}
             >
-                <Panel
-                    css={[
-                        { gridColumn: '1 / 3', gridRow: '3 / 6', margin: 4 },
-                        theme.backgrounds.gradient('neutral')
-                    ]}
-                />
+                <Panel css={[{ gridColumn: '1 / 3', gridRow: '3 / 6', margin: 4 }, theme.backgrounds.gradient('neutral')]} />
                 <Panel
                     css={[
                         {
@@ -66,10 +61,7 @@ export function Lecture04ReliableArchitectureSlide09StartupAndReconnect() {
                         padding: theme.spacings.half
                     }}
                 >
-                    <p>
-                        Стартуем, даже если зависимости недоступны (в том числе
-                        база данных)
-                    </p>
+                    <p>Стартуем, даже если зависимости недоступны (в том числе база данных)</p>
                 </div>
                 <div
                     css={{
@@ -78,10 +70,7 @@ export function Lecture04ReliableArchitectureSlide09StartupAndReconnect() {
                         padding: theme.spacings.half
                     }}
                 >
-                    <p>
-                        Он может включить безопасные функции и подключиться
-                        позже
-                    </p>
+                    <p>Он может включить безопасные функции и подключиться позже</p>
                 </div>
                 <div
                     css={{
@@ -91,10 +80,7 @@ export function Lecture04ReliableArchitectureSlide09StartupAndReconnect() {
                         color: theme.colors.textDark
                     }}
                 >
-                    <strong>
-                        После потери связи он должен переподключаться с
-                        ограниченной частотой
-                    </strong>
+                    <strong>После потери связи он должен переподключаться с ограниченной частотой</strong>
                 </div>
                 <div
                     css={{

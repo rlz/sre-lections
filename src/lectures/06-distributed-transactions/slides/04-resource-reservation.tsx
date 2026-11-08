@@ -40,12 +40,7 @@ export function Lecture06DistributedTransactionsSlide04ResourceReservation() {
                             theme.backgrounds.gradient('accent-1')
                         ]}
                     />
-                    <Panel
-                        css={[
-                            { gridColumn: '2', gridRow: '1 / 3', margin: 8 },
-                            theme.backgrounds.gradient('accent-3')
-                        ]}
-                    />
+                    <Panel css={[{ gridColumn: '2', gridRow: '1 / 3', margin: 8 }, theme.backgrounds.gradient('accent-3')]} />
                     <div
                         css={{
                             gridColumn: '1',
@@ -73,8 +68,7 @@ export function Lecture06DistributedTransactionsSlide04ResourceReservation() {
                             padding: theme.spacings.half
                         }}
                     >
-                        Резерв снижает риск, но не гарантирует успех всей
-                        операции.
+                        Резерв снижает риск, но не гарантирует успех всей операции.
                     </p>
                 </div>
             </Panel>

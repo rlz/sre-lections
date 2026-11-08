@@ -6,19 +6,10 @@ export function Lecture01ReliabilityBasicsSlide07ReliabilityFactors() {
 
     const makeLine = (row: number, text: string[]) => {
         return [
-            <Panel
-                key={`${row}-0`}
-                css={[
-                    { gridColumn: '1 / 4', gridRow: row },
-                    theme.backgrounds.gradient('light')
-                ]}
-            />,
+            <Panel key={`${row}-0`} css={[{ gridColumn: '1 / 4', gridRow: row }, theme.backgrounds.gradient('light')]} />,
             <Panel
                 key={`${row}-1`}
-                css={[
-                    { gridColumn: '2 / 4', gridRow: row, margin: 4 },
-                    theme.backgrounds.gradient(`accent-${row}`)
-                ]}
+                css={[{ gridColumn: '2 / 4', gridRow: row, margin: 4 }, theme.backgrounds.gradient(`accent-${row}`)]}
             />,
             <div
                 key={`${row}-2`}
@@ -66,10 +57,7 @@ export function Lecture01ReliabilityBasicsSlide07ReliabilityFactors() {
     return (
         <LectureContentSlide number={1}>
             <h1>Как добиться надёжности</h1>
-            <p>
-                Надёжность обеспечивается совокупностью всех процессов
-                разработки и эксплуатации
-            </p>
+            <p>Надёжность обеспечивается совокупностью всех процессов разработки и эксплуатации</p>
             <div
                 css={{
                     display: 'grid',
@@ -80,21 +68,9 @@ export function Lecture01ReliabilityBasicsSlide07ReliabilityFactors() {
                     marginTop: '1em'
                 }}
             >
-                {makeLine(1, [
-                    'Архитектура и код',
-                    'Оборудование',
-                    'Готовность выдерживать нагрузку'
-                ])}
-                {makeLine(2, [
-                    'Внесение изменений (процессы и скорость)',
-                    'Обеспеченность ресурсами',
-                    'Внешние партнёры и среда'
-                ])}
-                {makeLine(3, [
-                    'Команда и её подготовка',
-                    'Процессы разработки и эксплуатации',
-                    'Готовность к реагированию на катастрофы'
-                ])}
+                {makeLine(1, ['Архитектура и код', 'Оборудование', 'Готовность выдерживать нагрузку'])}
+                {makeLine(2, ['Внесение изменений (процессы и скорость)', 'Обеспеченность ресурсами', 'Внешние партнёры и среда'])}
+                {makeLine(3, ['Команда и её подготовка', 'Процессы разработки и эксплуатации', 'Готовность к реагированию на катастрофы'])}
             </div>
         </LectureContentSlide>
     )

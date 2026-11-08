@@ -22,11 +22,7 @@ function CourseHeader() {
             <h1 className="lecture-toolbar__title">Список лекций</h1>
             <nav className="lecture-toolbar__navigation" aria-label="Лекции">
                 <span aria-hidden="true">←</span>
-                <a
-                    href={`#/lectures/${firstLecture.id}`}
-                    aria-label="Следующая: лекция 1"
-                    title="Лекция 1"
-                >
+                <a href={`#/lectures/${firstLecture.id}`} aria-label="Следующая: лекция 1" title="Лекция 1">
                     →
                 </a>
             </nav>
@@ -45,9 +41,7 @@ function LectureCard({ lecture }: { lecture: Lecture }) {
             </div>
             <h2>{lecture.title}</h2>
             <p>{lecture.summary}</p>
-            <a href={`#/lectures/${lecture.id}`}>
-                {isAvailable ? 'Открыть конспект →' : 'Открыть страницу →'}
-            </a>
+            <a href={`#/lectures/${lecture.id}`}>{isAvailable ? 'Открыть конспект →' : 'Открыть страницу →'}</a>
         </article>
     )
 }
@@ -56,55 +50,33 @@ function CourseIndex() {
     return (
         <>
             <section className="course-author" aria-labelledby="author-title">
-                <img
-                    className="course-author__photo"
-                    src={authorPhoto}
-                    alt="Дмитрий Масленников"
-                />
+                <img className="course-author__photo" src={authorPhoto} alt="Дмитрий Масленников" />
                 <div>
                     <p className="section-label">Об авторе</p>
                     <h2 id="author-title">Дмитрий Масленников</h2>
                     <p>Я руковожу SRE в Т-Банке. В IT больше 20 лет.</p>
                     <p>
-                        Работал разработчиком: занимался системным
-                        программированием, backend- и frontend-разработкой,
-                        проектировал и эксплуатировал высоконагруженные
-                        распределённые системы. В Iponweb проектировал BidSwitch
-                        — рекламную платформу с нагрузкой порядка 2 млн запросов
-                        в секунду. Затем работал SRE в Google, в команде Google
-                        Search.
+                        Работал разработчиком: занимался системным программированием, backend- и frontend-разработкой, проектировал и
+                        эксплуатировал высоконагруженные распределённые системы. В Iponweb проектировал BidSwitch — рекламную платформу с
+                        нагрузкой порядка 2 млн запросов в секунду. Затем работал SRE в Google, в команде Google Search.
                     </p>
                     <p>
-                        Сейчас руковожу направлением SRE в Т-Банке: занимаюсь
-                        надёжностью информационных систем, организацией on-call,
-                        управлением инцидентами, требованиями к надёжности и
-                        развитием SRE-практик в масштабах большой
-                        технологической организации.
+                        Сейчас руковожу направлением SRE в Т-Банке: занимаюсь надёжностью информационных систем, организацией on-call,
+                        управлением инцидентами, требованиями к надёжности и развитием SRE-практик в масштабах большой технологической
+                        организации.
                     </p>
                     <p>
-                        Преподаю эксплуатацию и обеспечение бесперебойной работы
-                        информационных систем на ФКН ВШЭ, читаю лекции в других
-                        вузах, регулярно выступаю и провожу стримы на темы SRE и
-                        устройства сложных IT-систем.
+                        Преподаю эксплуатацию и обеспечение бесперебойной работы информационных систем на ФКН ВШЭ, читаю лекции в других
+                        вузах, регулярно выступаю и провожу стримы на темы SRE и устройства сложных IT-систем.
                     </p>
                     <p>
-                        Этот курс — моя попытка систематизировать практический
-                        опыт эксплуатации систем: не только рассказать, какие
-                        инструменты и практики существуют в SRE, но и объяснить,
-                        зачем они нужны, где работают, где перестают работать и
+                        Этот курс — моя попытка систематизировать практический опыт эксплуатации систем: не только рассказать, какие
+                        инструменты и практики существуют в SRE, но и объяснить, зачем они нужны, где работают, где перестают работать и
                         какие инженерные идеи за ними стоят.
                     </p>
-                    <a
-                        className="course-author__telegram"
-                        href="https://t.me/sre_pub"
-                        target="_blank"
-                        rel="noreferrer"
-                    >
+                    <a className="course-author__telegram" href="https://t.me/sre_pub" target="_blank" rel="noreferrer">
                         <span>Обсуждаем SRE в Telegram: @sre_pub →</span>
-                        <img
-                            src={telegramQr}
-                            alt="QR-код Telegram-чата @sre_pub"
-                        />
+                        <img src={telegramQr} alt="QR-код Telegram-чата @sre_pub" />
                     </a>
                 </div>
             </section>
@@ -130,26 +102,11 @@ function LecturePage({ lecture }: { lecture: Lecture }) {
                     SRE — лекции
                 </a>
                 <span>Лекция {lecture.number}</span>
-                <nav
-                    className="lecture-toolbar__navigation"
-                    aria-label="Лекции"
-                >
+                <nav className="lecture-toolbar__navigation" aria-label="Лекции">
                     <a
-                        href={
-                            previousLecture
-                                ? `#/lectures/${previousLecture.id}`
-                                : '#/'
-                        }
-                        aria-label={
-                            previousLecture
-                                ? `Предыдущая: лекция ${previousLecture.number}`
-                                : 'Предыдущая: список лекций'
-                        }
-                        title={
-                            previousLecture
-                                ? `Лекция ${previousLecture.number}`
-                                : 'Список лекций'
-                        }
+                        href={previousLecture ? `#/lectures/${previousLecture.id}` : '#/'}
+                        aria-label={previousLecture ? `Предыдущая: лекция ${previousLecture.number}` : 'Предыдущая: список лекций'}
+                        title={previousLecture ? `Лекция ${previousLecture.number}` : 'Список лекций'}
                     >
                         <FontAwesomeIcon icon={faArrowLeft} />
                     </a>

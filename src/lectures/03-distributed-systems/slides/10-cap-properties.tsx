@@ -33,12 +33,7 @@ export function Lecture03DistributedSystemsSlide10CapProperties() {
                     padding: 0
                 }}
             >
-                <Panel
-                    css={[
-                        { gridColumn: '1', gridRow: '1 / 3' },
-                        theme.backgrounds.gradient('light')
-                    ]}
-                />
+                <Panel css={[{ gridColumn: '1', gridRow: '1 / 3' }, theme.backgrounds.gradient('light')]} />
                 <div
                     css={{
                         gridColumn: '1',
@@ -47,10 +42,7 @@ export function Lecture03DistributedSystemsSlide10CapProperties() {
                     }}
                 >
                     <h1>CAP: три свойства системы</h1>
-                    <p>
-                        Три свойства помогают описать поведение распределённой
-                        системы.
-                    </p>
+                    <p>Три свойства помогают описать поведение распределённой системы.</p>
                 </div>
                 <div
                     css={{
@@ -104,9 +96,7 @@ export function Lecture03DistributedSystemsSlide10CapProperties() {
                                 padding: theme.spacings.half,
                                 paddingTop: theme.spacings.compact,
                                 ...(index === 2 && {
-                                    color: theme.backgrounds.gradient(
-                                        'accent-3'
-                                    ).color
+                                    color: theme.backgrounds.gradient('accent-3').color
                                 })
                             }}
                         >

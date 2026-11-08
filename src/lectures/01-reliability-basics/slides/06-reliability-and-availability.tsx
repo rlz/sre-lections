@@ -35,10 +35,7 @@ export function Lecture01ReliabilityBasicsSlide06ReliabilityAndAvailability() {
                             }}
                         >
                             <h2>Надёжность</h2>
-                            <p>
-                                Способность выполнять обещанную функцию в
-                                заданных условиях
-                            </p>
+                            <p>Способность выполнять обещанную функцию в заданных условиях</p>
                         </div>
                         <img
                             src={reliabilityArchitecture}
@@ -71,10 +68,7 @@ export function Lecture01ReliabilityBasicsSlide06ReliabilityAndAvailability() {
                             }}
                         >
                             <h2>Доступность</h2>
-                            <p>
-                                Обобщенная история успешности предоставления
-                                услуги зависит от методики измерения.
-                            </p>
+                            <p>Обобщенная история успешности предоставления услуги зависит от методики измерения.</p>
                         </div>
                         <img
                             src={availabilityDashboard}

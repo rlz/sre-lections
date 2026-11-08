@@ -6,8 +6,7 @@ export const lecture06DistributedTransactions: Lecture = {
     id: 'distributed-transactions',
     number: 6,
     title: 'Распределённые транзакции',
-    summary:
-        'Двухфазный коммит, саги, идемпотентность и оркестрация процессов.',
+    summary: 'Двухфазный коммит, саги, идемпотентность и оркестрация процессов.',
     duration: '90 минут',
     status: 'available',
     Notes: Lecture06DistributedTransactionsNotes,

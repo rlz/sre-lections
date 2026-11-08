@@ -20,12 +20,7 @@ export function Lecture04ReliableArchitectureSlide08CircuitBreaker() {
                     theme.backgrounds.gradient('light')
                 ]}
             >
-                <Panel
-                    css={[
-                        { gridColumn: '1 / 3', gridRow: '3 / 6', margin: 4 },
-                        theme.backgrounds.gradient('neutral')
-                    ]}
-                />
+                <Panel css={[{ gridColumn: '1 / 3', gridRow: '3 / 6', margin: 4 }, theme.backgrounds.gradient('neutral')]} />
                 <Panel
                     css={[
                         {
@@ -74,10 +69,7 @@ export function Lecture04ReliableArchitectureSlide08CircuitBreaker() {
                         padding: theme.spacings.half
                     }}
                 >
-                    <p>
-                        Выключатель пропускает пробные запросы и открывает путь
-                        после восстановления
-                    </p>
+                    <p>Выключатель пропускает пробные запросы и открывает путь после восстановления</p>
                 </div>
                 <div
                     css={{
@@ -87,10 +79,7 @@ export function Lecture04ReliableArchitectureSlide08CircuitBreaker() {
                         color: theme.colors.textDark
                     }}
                 >
-                    <strong>
-                        Возобновляйте подключения постепенно и со случайным
-                        смещением
-                    </strong>
+                    <strong>Возобновляйте подключения постепенно и со случайным смещением</strong>
                 </div>
                 <div
                     css={{

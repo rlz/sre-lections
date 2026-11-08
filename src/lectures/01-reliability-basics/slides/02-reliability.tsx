@@ -54,13 +54,11 @@ export function Lecture01ReliabilityBasicsSlide02Reliability() {
                     <div css={{ flex: 1, padding: theme.spacings.half }}>
                         <h1>Что такое надёжность</h1>
                         <p>
-                            <strong>Наивное определение:</strong> способность
-                            системы выполнять обещанную пользователю функцию.
+                            <strong>Наивное определение:</strong> способность системы выполнять обещанную пользователю функцию.
                         </p>
                         <p>
-                            Для практического применения это определение нужно
-                            уточнить. Даже вопрос о том, оказана ли услуга,
-                            может вызвать разногласия.
+                            Для практического применения это определение нужно уточнить. Даже вопрос о том, оказана ли услуга, может вызвать
+                            разногласия.
                         </p>
                     </div>
                     <div
@@ -108,12 +106,7 @@ export function Lecture01ReliabilityBasicsSlide02Reliability() {
                         theme.backgrounds.gradient('accent-2')
                     ]}
                 />
-                <Panel
-                    css={[
-                        { gridColumn: '3', gridRow: '2', margin: 12 },
-                        theme.backgrounds.gradient('accent-3')
-                    ]}
-                />
+                <Panel css={[{ gridColumn: '3', gridRow: '2', margin: 12 }, theme.backgrounds.gradient('accent-3')]} />
                 <div
                     css={[
                         {
@@ -124,8 +117,7 @@ export function Lecture01ReliabilityBasicsSlide02Reliability() {
                 >
                     <div css={numberCss}>1</div>
                     <div>
-                        Первый сложный вопрос: а надёжность{' '}
-                        <strong>чего именно</strong> мы обеспечиваем?
+                        Первый сложный вопрос: а надёжность <strong>чего именно</strong> мы обеспечиваем?
                     </div>
                 </div>
                 <div
@@ -138,8 +130,7 @@ export function Lecture01ReliabilityBasicsSlide02Reliability() {
                 >
                     <div css={numberCss}>2</div>
                     <div>
-                        Второй сложный вопрос: что мы называем{' '}
-                        <strong>успешной работой</strong> сервиса?
+                        Второй сложный вопрос: что мы называем <strong>успешной работой</strong> сервиса?
                     </div>
                 </div>
                 <div
@@ -153,8 +144,7 @@ export function Lecture01ReliabilityBasicsSlide02Reliability() {
                 >
                     <div css={numberCss}>3</div>
                     <div>
-                        Третий сложный вопрос: а как вообще это можно{' '}
-                        <strong>измерять</strong>?
+                        Третий сложный вопрос: а как вообще это можно <strong>измерять</strong>?
                     </div>
                 </div>
             </Panel>

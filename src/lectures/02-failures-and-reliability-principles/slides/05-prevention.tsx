@@ -15,12 +15,7 @@ export function Lecture02FailuresAndReliabilityPrinciplesSlide05Prevention() {
                     gap: 4
                 }}
             >
-                <Panel
-                    css={[
-                        { gridRow: '1 / 4', gridColumn: '1 / 4' },
-                        theme.backgrounds.gradient('light')
-                    ]}
-                ></Panel>
+                <Panel css={[{ gridRow: '1 / 4', gridColumn: '1 / 4' }, theme.backgrounds.gradient('light')]}></Panel>
                 <div
                     css={{
                         gridRow: '1',
@@ -112,14 +107,8 @@ export function Lecture02FailuresAndReliabilityPrinciplesSlide05Prevention() {
                 >
                     <h2>Коммуникация</h2>
                     <p>Включая письменное общение и документацию.</p>
-                    <p>
-                        Много сбоев происходит от того, что кто-то чего-то не
-                        знал или неправильно понял.
-                    </p>
-                    <p>
-                        Документация может отсутствовать, быть неполной,
-                        устаревшей, неверной или избыточной.
-                    </p>
+                    <p>Много сбоев происходит от того, что кто-то чего-то не знал или неправильно понял.</p>
+                    <p>Документация может отсутствовать, быть неполной, устаревшей, неверной или избыточной.</p>
                 </Panel>
             </div>
         </LectureContentSlide>

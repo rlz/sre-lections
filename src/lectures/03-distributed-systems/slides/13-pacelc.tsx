@@ -24,12 +24,7 @@ export function Lecture03DistributedSystemsSlide13Pacelc() {
                     padding: 0
                 }}
             >
-                <Panel
-                    css={[
-                        { gridColumn: '1 / 3', gridRow: '1 / 5' },
-                        theme.backgrounds.gradient('light')
-                    ]}
-                />
+                <Panel css={[{ gridColumn: '1 / 3', gridRow: '1 / 5' }, theme.backgrounds.gradient('light')]} />
                 <div
                     css={{
                         gridColumn: '1 / 3',
@@ -38,29 +33,11 @@ export function Lecture03DistributedSystemsSlide13Pacelc() {
                     }}
                 >
                     <h1>PACELC: выбор при сбое и в обычной работе</h1>
-                    <p css={{ margin: 0 }}>
-                        P — Partition · A — Availability · C — Consistency · E —
-                        Else · L — Latency · C — Consistency
-                    </p>
+                    <p css={{ margin: 0 }}>P — Partition · A — Availability · C — Consistency · E — Else · L — Latency · C — Consistency</p>
                 </div>
-                <Panel
-                    css={[
-                        { gridColumn: '1 / 3', gridRow: '3 / 5', margin: 4 },
-                        theme.backgrounds.gradient('accent-1')
-                    ]}
-                />
-                <Panel
-                    css={[
-                        { gridColumn: '1 / 3', gridRow: '4', margin: 8 },
-                        theme.backgrounds.gradient('accent-2')
-                    ]}
-                />
-                <Panel
-                    css={[
-                        { gridColumn: '1', gridRow: '2 / 5', margin: 12 },
-                        theme.backgrounds.gradient('dark')
-                    ]}
-                />
+                <Panel css={[{ gridColumn: '1 / 3', gridRow: '3 / 5', margin: 4 }, theme.backgrounds.gradient('accent-1')]} />
+                <Panel css={[{ gridColumn: '1 / 3', gridRow: '4', margin: 8 }, theme.backgrounds.gradient('accent-2')]} />
+                <Panel css={[{ gridColumn: '1', gridRow: '2 / 5', margin: 12 }, theme.backgrounds.gradient('dark')]} />
                 <div
                     css={{
                         gridColumn: '1',
@@ -87,34 +64,29 @@ export function Lecture03DistributedSystemsSlide13Pacelc() {
                                 background: 'currentColor'
                             }}
                         />
-                        {pacelcExplanations.map(
-                            ([letter, explanation], index) => (
-                                <p
-                                    key={`${letter}-${index}`}
+                        {pacelcExplanations.map(([letter, explanation], index) => (
+                            <p
+                                key={`${letter}-${index}`}
+                                css={{
+                                    display: 'grid',
+                                    gridTemplateColumns: '1.5em 1fr',
+                                    columnGap: '1.5em',
+                                    alignItems: 'baseline',
+                                    alignSelf: 'center',
+                                    margin: 0
+                                }}
+                            >
+                                <strong
                                     css={{
-                                        display: 'grid',
-                                        gridTemplateColumns: '1.5em 1fr',
-                                        columnGap: '1.5em',
-                                        alignItems: 'baseline',
-                                        alignSelf: 'center',
-                                        margin: 0
+                                        justifySelf: 'end',
+                                        alignSelf: index === 2 ? 'center' : 'baseline'
                                     }}
                                 >
-                                    <strong
-                                        css={{
-                                            justifySelf: 'end',
-                                            alignSelf:
-                                                index === 2
-                                                    ? 'center'
-                                                    : 'baseline'
-                                        }}
-                                    >
-                                        {letter}
-                                    </strong>
-                                    <span>{explanation}</span>
-                                </p>
-                            )
-                        )}
+                                    {letter}
+                                </strong>
+                                <span>{explanation}</span>
+                            </p>
+                        ))}
                     </div>
                 </div>
                 <div
@@ -125,10 +97,7 @@ export function Lecture03DistributedSystemsSlide13Pacelc() {
                     }}
                 >
                     <h2>При разделении сети</h2>
-                    <p>
-                        Продолжать отвечать на запросы или сохранять строгую
-                        согласованность при потере связи между узлами?
-                    </p>
+                    <p>Продолжать отвечать на запросы или сохранять строгую согласованность при потере связи между узлами?</p>
                 </div>
                 <div
                     css={{
@@ -138,10 +107,7 @@ export function Lecture03DistributedSystemsSlide13Pacelc() {
                     }}
                 >
                     <h2>В обычной работе</h2>
-                    <p>
-                        Отвечать с меньшей задержкой или ждать подтверждений
-                        ради строгой согласованности?
-                    </p>
+                    <p>Отвечать с меньшей задержкой или ждать подтверждений ради строгой согласованности?</p>
                 </div>
             </div>
         </LectureContentSlide>

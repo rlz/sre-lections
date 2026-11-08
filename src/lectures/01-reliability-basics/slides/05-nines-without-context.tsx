@@ -14,12 +14,7 @@ export function Lecture01ReliabilityBasicsSlide05NinesWithoutContext() {
                 }}
             >
                 <Panel css={{ gridRow: '1 / 4', gridColumn: '1 / 3' }} />
-                <Panel
-                    css={[
-                        { gridRow: '2 / 4', gridColumn: '1 / 3', margin: 4 },
-                        theme.backgrounds.gradient('neutral')
-                    ]}
-                />
+                <Panel css={[{ gridRow: '2 / 4', gridColumn: '1 / 3', margin: 4 }, theme.backgrounds.gradient('neutral')]} />
                 <div
                     css={{
                         gridRow: '1',
@@ -28,13 +23,9 @@ export function Lecture01ReliabilityBasicsSlide05NinesWithoutContext() {
                     }}
                 >
                     <h1>Девятки без контекста ничего не обещают</h1>
+                    <p>В рекламных материалах и статьях в интернете вы можете увидеть заявления о надёжности в несколько девяток.</p>
                     <p>
-                        В рекламных материалах и статьях в интернете вы можете
-                        увидеть заявления о надёжности в несколько девяток.
-                    </p>
-                    <p>
-                        За одинаковыми числами могут стоять разные методики и
-                        условия измерения. Чтобы понять обещание, нужно уточнить
+                        За одинаковыми числами могут стоять разные методики и условия измерения. Чтобы понять обещание, нужно уточнить
                         детали.
                     </p>
                     <p>Показатели разных компаний могут быть несопоставимы.</p>

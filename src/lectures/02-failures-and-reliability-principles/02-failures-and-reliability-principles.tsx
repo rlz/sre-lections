@@ -6,8 +6,7 @@ export const lecture02FailuresAndReliabilityPrinciples: Lecture = {
     id: 'failures-and-reliability-principles',
     number: 2,
     title: 'Сбои и принципы надёжности',
-    summary:
-        'Как предотвращать сбои, ограничивать их влияние, восстанавливаться после них и учиться на ошибках.',
+    summary: 'Как предотвращать сбои, ограничивать их влияние, восстанавливаться после них и учиться на ошибках.',
     duration: '90 минут',
     status: 'available',
     Notes: Lecture02FailuresAndReliabilityPrinciplesNotes,

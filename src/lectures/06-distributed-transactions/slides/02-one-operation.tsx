@@ -41,12 +41,7 @@ export function Lecture06DistributedTransactionsSlide02OneOperation() {
                             theme.backgrounds.gradient('accent-1')
                         ]}
                     />
-                    <Panel
-                        css={[
-                            { gridColumn: '3', gridRow: '1 / 3', margin: 8 },
-                            theme.backgrounds.gradient('accent-2')
-                        ]}
-                    />
+                    <Panel css={[{ gridColumn: '3', gridRow: '1 / 3', margin: 8 }, theme.backgrounds.gradient('accent-2')]} />
                     {['Заказ', 'Оплата', 'Доставка'].map((label, index) => (
                         <div
                             key={label}

@@ -71,10 +71,7 @@ export function LectureClosingSlide({
                             }}
                         />
                     ) : (
-                        <div
-                            aria-label="Место для иллюстрации"
-                            css={{ width: '100%', height: '100%' }}
-                        />
+                        <div aria-label="Место для иллюстрации" css={{ width: '100%', height: '100%' }} />
                     )}
                 </div>
             </div>

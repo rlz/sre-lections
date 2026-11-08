@@ -20,12 +20,7 @@ export function Lecture04ReliableArchitectureSlide15AfterFailure() {
                     theme.backgrounds.gradient('light')
                 ]}
             >
-                <Panel
-                    css={[
-                        { gridColumn: '1 / 3', gridRow: '3', margin: 4 },
-                        theme.backgrounds.gradient('accent-1')
-                    ]}
-                />
+                <Panel css={[{ gridColumn: '1 / 3', gridRow: '3', margin: 4 }, theme.backgrounds.gradient('accent-1')]} />
                 <div
                     css={{
                         gridColumn: '1 / 3',
@@ -46,9 +41,7 @@ export function Lecture04ReliableArchitectureSlide15AfterFailure() {
                     <h2>Полезные инструменты</h2>
                     <ul>
                         <li>поиска пострадавших</li>
-                        <li>
-                            сверки данных с соседними системами и партнерами
-                        </li>
+                        <li>сверки данных с соседними системами и партнерами</li>
                         <li>внесения исправлений в данные</li>
                         <li>очистки очередей</li>
                     </ul>

@@ -6,8 +6,7 @@ export const lecture18TeamProcesses: Lecture = {
     id: 'team-processes',
     number: 18,
     title: 'Процессы в команде',
-    summary:
-        'Дежурства, документация, обучение и регулярная работа с инцидентами.',
+    summary: 'Дежурства, документация, обучение и регулярная работа с инцидентами.',
     duration: '90 минут',
     status: 'available',
     Notes: Lecture18TeamProcessesNotes,

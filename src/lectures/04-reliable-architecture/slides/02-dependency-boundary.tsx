@@ -18,12 +18,7 @@ export function Lecture04ReliableArchitectureSlide02DependencyBoundary() {
                     padding: 0
                 }}
             >
-                <Panel
-                    css={[
-                        { gridColumn: '1', gridRow: '1 / 3' },
-                        theme.backgrounds.gradient('light')
-                    ]}
-                />
+                <Panel css={[{ gridColumn: '1', gridRow: '1 / 3' }, theme.backgrounds.gradient('light')]} />
                 <div
                     css={{
                         gridColumn: '1',
@@ -34,8 +29,7 @@ export function Lecture04ReliableArchitectureSlide02DependencyBoundary() {
                 >
                     <h1>Поговорим о зависимостях</h1>
                     <p>
-                        Перед тем как начать, условимся, что база данных — такая
-                        же равноправная зависимость, как и остальные, и никаких
+                        Перед тем как начать, условимся, что база данных — такая же равноправная зависимость, как и остальные, и никаких
                         особых привилегий не имеет.
                     </p>
                 </div>

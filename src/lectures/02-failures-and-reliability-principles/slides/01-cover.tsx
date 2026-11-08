@@ -37,9 +37,7 @@ export function Lecture02FailuresAndReliabilityPrinciplesSlide01Cover() {
                     <ul>
                         <li>Что считать сбоем</li>
                         <li>Сколько стоят сбои</li>
-                        <li>
-                            Как уменьшать число, масштаб и длительность сбоев
-                        </li>
+                        <li>Как уменьшать число, масштаб и длительность сбоев</li>
                         <li>Какие привычки помогают команде</li>
                     </ul>
                 </div>

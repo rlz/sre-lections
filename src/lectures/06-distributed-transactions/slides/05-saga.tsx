@@ -41,17 +41,8 @@ export function Lecture06DistributedTransactionsSlide05Saga() {
                             theme.backgrounds.gradient('accent-1')
                         ]}
                     />
-                    <Panel
-                        css={[
-                            { gridColumn: '3', gridRow: '1 / 3', margin: 8 },
-                            theme.backgrounds.gradient('accent-2')
-                        ]}
-                    />
-                    {[
-                        'Заказ создан',
-                        'Оплата прошла',
-                        'Доставка не оформлена'
-                    ].map((label, index) => (
+                    <Panel css={[{ gridColumn: '3', gridRow: '1 / 3', margin: 8 }, theme.backgrounds.gradient('accent-2')]} />
+                    {['Заказ создан', 'Оплата прошла', 'Доставка не оформлена'].map((label, index) => (
                         <div
                             key={label}
                             css={{
@@ -75,8 +66,7 @@ export function Lecture06DistributedTransactionsSlide05Saga() {
                             textAlign: 'center'
                         }}
                     >
-                        Компенсация исправляет бизнес-эффект, а не стирает
-                        прошлое.
+                        Компенсация исправляет бизнес-эффект, а не стирает прошлое.
                     </p>
                 </div>
             </Panel>

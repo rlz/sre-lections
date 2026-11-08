@@ -40,12 +40,7 @@ export function Lecture06DistributedTransactionsSlide03TwoPhaseCommit() {
                             theme.backgrounds.gradient('accent-1')
                         ]}
                     />
-                    <Panel
-                        css={[
-                            { gridColumn: '2', gridRow: '1 / 3', margin: 8 },
-                            theme.backgrounds.gradient('accent-2')
-                        ]}
-                    />
+                    <Panel css={[{ gridColumn: '2', gridRow: '1 / 3', margin: 8 }, theme.backgrounds.gradient('accent-2')]} />
                     <div
                         css={{
                             gridColumn: '1',
@@ -54,10 +49,7 @@ export function Lecture06DistributedTransactionsSlide03TwoPhaseCommit() {
                         }}
                     >
                         <h2>1. Подготовка</h2>
-                        <p>
-                            Каждый участник проверяет, может ли выполнить свою
-                            часть, и резервирует ресурсы.
-                        </p>
+                        <p>Каждый участник проверяет, может ли выполнить свою часть, и резервирует ресурсы.</p>
                     </div>
                     <div
                         css={{

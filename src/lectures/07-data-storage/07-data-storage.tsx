@@ -6,8 +6,7 @@ export const lecture07DataStorage: Lecture = {
     id: 'data-storage',
     number: 7,
     title: 'Хранение данных',
-    summary:
-        'Типы баз данных, модели доступа, индексы, локальность данных и ACID/BASE.',
+    summary: 'Типы баз данных, модели доступа, индексы, локальность данных и ACID/BASE.',
     duration: '90 минут',
     status: 'available',
     Notes: Lecture07DataStorageNotes,

@@ -1,11 +1,6 @@
 import { css } from '@emotion/react'
 import type { PropsWithChildren } from 'react'
-import {
-    DecoratedSlide,
-    Panel,
-    SlideNumber,
-    useSlidesTheme
-} from 'rlz-web-slides'
+import { DecoratedSlide, Panel, SlideNumber, useSlidesTheme } from 'rlz-web-slides'
 
 interface LectureCoverSlideProps extends PropsWithChildren {
     number: number
@@ -49,13 +44,7 @@ export function LectureCoverSlide({
                     <h1>{lectureTitle}</h1>
                     <p css={{ marginTop: 40 }}>{lectureSummary}</p>
                 </div>
-                <Panel
-                    css={
-                        panelPadding === undefined
-                            ? { gridColumn: '2' }
-                            : { gridColumn: '2', padding: panelPadding }
-                    }
-                >
+                <Panel css={panelPadding === undefined ? { gridColumn: '2' } : { gridColumn: '2', padding: panelPadding }}>
                     {children}
                 </Panel>
             </div>

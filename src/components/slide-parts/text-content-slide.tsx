@@ -14,12 +14,7 @@ interface TextContentSlideProps {
     blocks: TextContentBlock[]
 }
 
-export function TextContentSlide({
-    lectureNumber,
-    title,
-    lead,
-    blocks
-}: TextContentSlideProps) {
+export function TextContentSlide({ lectureNumber, title, lead, blocks }: TextContentSlideProps) {
     const theme = useSlidesTheme()
     const columns = blocks.length === 3 || blocks.length === 5 ? 3 : 2
 
@@ -52,9 +47,7 @@ export function TextContentSlide({
                         <Panel
                             key={block.title}
                             css={[
-                                theme.backgrounds.gradient(
-                                    `accent-${(index % 3) + 1}`
-                                ),
+                                theme.backgrounds.gradient(`accent-${(index % 3) + 1}`),
                                 {
                                     display: 'flex',
                                     flexDirection: 'column',

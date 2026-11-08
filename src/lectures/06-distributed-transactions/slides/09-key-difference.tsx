@@ -40,12 +40,7 @@ export function Lecture06DistributedTransactionsSlide09KeyDifference() {
                             theme.backgrounds.gradient('accent-1')
                         ]}
                     />
-                    <Panel
-                        css={[
-                            { gridColumn: '2', gridRow: '1 / 3', margin: 8 },
-                            theme.backgrounds.gradient('accent-2')
-                        ]}
-                    />
+                    <Panel css={[{ gridColumn: '2', gridRow: '1 / 3', margin: 8 }, theme.backgrounds.gradient('accent-2')]} />
                     <div
                         css={{
                             gridColumn: '1',
@@ -73,8 +68,7 @@ export function Lecture06DistributedTransactionsSlide09KeyDifference() {
                             padding: theme.spacings.half
                         }}
                     >
-                        Для обоих подходов заранее продумайте сбои, повторы и
-                        состояние процесса.
+                        Для обоих подходов заранее продумайте сбои, повторы и состояние процесса.
                     </p>
                 </div>
             </Panel>

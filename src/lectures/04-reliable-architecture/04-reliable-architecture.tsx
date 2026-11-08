@@ -6,8 +6,7 @@ export const lecture04ReliableArchitecture: Lecture = {
     id: 'reliable-architecture',
     number: 4,
     title: 'Архитектура надёжных сервисов',
-    summary:
-        'Важные вещи, о которых надо помнить при проектировании архитектуры.',
+    summary: 'Важные вещи, о которых надо помнить при проектировании архитектуры.',
     duration: '90 минут',
     status: 'available',
     Notes: Lecture04ReliableArchitectureNotes,
