@@ -11,7 +11,7 @@ This repository contains the presentation materials for the university SRE cours
 
 ## Project conventions
 
-- Use 4 spaces, single quotes, no semicolons, and no trailing commas. Run Prettier before finishing code changes.
+- Use 4 spaces, single quotes, no semicolons, and no trailing commas. Run Oxfmt before finishing code changes.
 - Do not set `line-height` or `letter-spacing` in styles; rely on the typography defaults from `web-slides` and the browser.
 - Set slide font sizes through `SlidesTheme.typography`; use relative `em` values only for local typographic hierarchy. Declare slide CSS inside the slide render function so it can use `SlidesTheme` tokens.
 - Write presentation copy in Russian unless a slide explicitly needs English terminology or source code.
