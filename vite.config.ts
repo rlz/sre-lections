@@ -4,5 +4,10 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
     base: './',
-    plugins: [mdx(), react({ jsxImportSource: '@emotion/react' })]
+    plugins: [mdx(), react({ jsxImportSource: '@emotion/react' })],
+    build: {
+        rolldownOptions: {
+            input: ['index.html', '.templates/index.html']
+        }
+    }
 })
