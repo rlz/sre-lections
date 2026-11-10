@@ -360,3 +360,8 @@ h1 {
         width: min(16rem, 100%);
     }
 }
+
+.templates-page {
+    width: min(100%, max(0px, calc(106.666667dvh - 99.555556px)));
+    padding-bottom: 0;
+}

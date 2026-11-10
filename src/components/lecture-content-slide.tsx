@@ -5,11 +5,12 @@ import { DecoratedSlide, SlideNumber, useSlidesTheme } from 'rlz-web-slides'
 
 type LectureContentSlideProps = {
     number: number
+    headerRight?: string
     css?: Interpolation<Theme>
     children: ReactNode
 }
 
-export function LectureContentSlide({ number, css: slideCss, children }: LectureContentSlideProps) {
+export function LectureContentSlide({ number, headerRight = `Лекция ${number}`, css: slideCss, children }: LectureContentSlideProps) {
     const theme = useSlidesTheme()
     const content = css({
         display: 'flex',
@@ -20,7 +21,7 @@ export function LectureContentSlide({ number, css: slideCss, children }: Lecture
     return (
         <DecoratedSlide
             headerLeft="SRE · университетский курс"
-            headerRight={`Лекция ${number}`}
+            headerRight={headerRight}
             footerLeft={null}
             footerRight={<SlideNumber />}
             css={[theme.backgrounds.solid('neutral'), theme.typography, slideCss]}

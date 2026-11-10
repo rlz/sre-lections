@@ -5,6 +5,7 @@ import { Presentation } from 'rlz-web-slides'
 import authorPhoto from './assets/dmitry-maslennikov.jpg'
 import telegramQr from './assets/telegram-sre-pub-qr.svg'
 import { findLecture, lectures, type Lecture } from './lectures'
+import { templateSlides } from './templates'
 
 function lectureIdFromHash() {
     const match = window.location.hash.match(/^#\/lectures\/([^/]+)$/)
@@ -155,6 +156,16 @@ export function App() {
     }, [])
 
     const lecture = findLecture(lectureId)
+
+    if (window.location.pathname.replace(/\/$/, '') === '/.templates') {
+        return (
+            <main className="site-shell templates-page">
+                <section className="lecture-slides" aria-label="Шаблоны слайдов">
+                    <Presentation slides={templateSlides} controls />
+                </section>
+            </main>
+        )
+    }
 
     return (
         <main className="site-shell">
