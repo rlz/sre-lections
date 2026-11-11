@@ -30,7 +30,8 @@ export function ImagePlaceholder({ width, height, margin = 0, className }: Image
                     display: 'flex', // only for placeholder
                     alignItems: 'center', // only for placeholder
                     justifyContent: 'center', // only for placeholder
-                    textAlign: 'center' // only for placeholder
+                    textAlign: 'center', // only for placeholder
+                    color: theme.colors.textLight // only for placeholder
                 },
                 theme.shadows.low // important for image
             ]}
