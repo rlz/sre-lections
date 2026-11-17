@@ -37,7 +37,7 @@ export function ImagePlaceholder({ width, height, margin = 0, className }: Image
             ]}
         >
             <div>
-                Плейсхолдер изображения
+                Изображение
                 <br />({width}x{height})
             </div>
         </div>
