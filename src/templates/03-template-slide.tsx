@@ -167,12 +167,19 @@ export function TemplateSlide03() {
                         Lorem ipsum dolor sit amet
                     </p>
                 </TextBlock>
-                <ImagePlaceholder
-                    width={1024}
-                    height={1600}
-                    margin={12}
-                    css={{ height: 'calc(100% - 24px)', gridColumn: '3', gridRow: '1 / 5' }}
-                />
+                <div
+                    css={{
+                        height: 'calc(100% - 24px)',
+                        margin: 12,
+                        gridColumn: '3',
+                        gridRow: '1 / 5',
+                        aspectRatio: '1024 / 1600',
+                        contain: 'inline-size'
+                    }}
+                >
+                    {/* При замене оставьте контейнер и задайте изображению height: '100%', width: 'auto'. */}
+                    <ImagePlaceholder width={1024} height={1600} css={{ height: '100%', borderRadius: theme.radius - 12 }} />
+                </div>
             </div>
         </LectureContentSlide>
     )

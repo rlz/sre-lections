@@ -96,12 +96,19 @@ export function TemplateSlide06() {
                 <TextBlock gridColumn="1" gridRow="4" textDark>
                     <p css={{ marginBottom: 0 }}>Lorem ipsum dolor sit amet</p>
                 </TextBlock>
-                <ImagePlaceholder
-                    width={1024}
-                    height={1600}
-                    margin={16}
-                    css={{ height: 'calc(100% - 32px)', gridColumn: '2', gridRow: '1 / 5' }}
-                />
+                <div
+                    css={{
+                        height: 'calc(100% - 32px)',
+                        margin: 16,
+                        gridColumn: '2',
+                        gridRow: '1 / 5',
+                        aspectRatio: '1024 / 1600',
+                        contain: 'inline-size'
+                    }}
+                >
+                    {/* При замене оставьте контейнер и задайте изображению height: '100%', width: 'auto'. */}
+                    <ImagePlaceholder width={1024} height={1600} css={{ height: '100%', borderRadius: theme.radius - 16 }} />
+                </div>
             </div>
         </LectureContentSlide>
     )
