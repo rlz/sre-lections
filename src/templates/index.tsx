@@ -14,6 +14,7 @@ import { TemplateSlide13 } from './13-template-slide'
 import { TemplateSlide14 } from './14-template-slide'
 import { TemplateSlide15 } from './15-template-slide'
 import { TemplateSlide16 } from './16-template-slide'
+import { TemplateSlide17 } from './17-template-slide'
 
 export const templateSlides = [
     <TemplateSlide01 key="01" />,
@@ -31,5 +32,6 @@ export const templateSlides = [
     <TemplateSlide13 key="13" />,
     <TemplateSlide14 key="14" />,
     <TemplateSlide15 key="15" />,
-    <TemplateSlide16 key="16" />
+    <TemplateSlide16 key="16" />,
+    <TemplateSlide17 key="17" />
 ]
