@@ -7,16 +7,15 @@ import { lecture06DistributedTransactions } from './06-distributed-transactions/
 import { lecture07DataStorage } from './07-data-storage/07-data-storage'
 import { lecture08Replication } from './08-replication/08-replication'
 import { lecture09Partitioning } from './09-partitioning/09-partitioning'
-import { lecture10MonitoringMetrics } from './10-monitoring-metrics/10-monitoring-metrics'
-import { lecture11LoggingAndTracing } from './11-logging-and-tracing/11-logging-and-tracing'
-import { lecture12FailureDetection } from './12-failure-detection/12-failure-detection'
-import { lecture13Alerting } from './13-alerting/13-alerting'
-import { lecture14ServiceLevels } from './14-service-levels/14-service-levels'
-import { lecture15FailureCausesAndTriggers } from './15-failure-causes-and-triggers/15-failure-causes-and-triggers'
-import { lecture16IncidentResponseAndPostmortems } from './16-incident-response-and-postmortems/16-incident-response-and-postmortems'
-import { lecture17Resilience } from './17-resilience/17-resilience'
-import { lecture18TeamProcesses } from './18-team-processes/18-team-processes'
-import { lecture19ClientApplications } from './19-client-applications/19-client-applications'
+import { lecture10Monitoring } from './10-monitoring/10-monitoring'
+import { lecture11FailureDetection } from './11-failure-detection/11-failure-detection'
+import { lecture12Alerting } from './12-alerting/12-alerting'
+import { lecture13ServiceLevels } from './13-service-levels/13-service-levels'
+import { lecture14FailureCausesAndTriggers } from './14-failure-causes-and-triggers/14-failure-causes-and-triggers'
+import { lecture15IncidentResponseAndPostmortems } from './15-incident-response-and-postmortems/15-incident-response-and-postmortems'
+import { lecture16Resilience } from './16-resilience/16-resilience'
+import { lecture17TeamProcesses } from './17-team-processes/17-team-processes'
+import { lecture18ClientApplications } from './18-client-applications/18-client-applications'
 import type { Lecture } from './types'
 
 export type { Lecture } from './types'
@@ -31,16 +30,15 @@ export const lectures: ReadonlyArray<Lecture> = [
     lecture07DataStorage,
     lecture08Replication,
     lecture09Partitioning,
-    lecture10MonitoringMetrics,
-    lecture11LoggingAndTracing,
-    lecture12FailureDetection,
-    lecture13Alerting,
-    lecture14ServiceLevels,
-    lecture15FailureCausesAndTriggers,
-    lecture16IncidentResponseAndPostmortems,
-    lecture17Resilience,
-    lecture18TeamProcesses,
-    lecture19ClientApplications
+    lecture10Monitoring,
+    lecture11FailureDetection,
+    lecture12Alerting,
+    lecture13ServiceLevels,
+    lecture14FailureCausesAndTriggers,
+    lecture15IncidentResponseAndPostmortems,
+    lecture16Resilience,
+    lecture17TeamProcesses,
+    lecture18ClientApplications
 ]
 
 export function findLecture(id: string | undefined) {
