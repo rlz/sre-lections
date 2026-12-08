@@ -30,7 +30,7 @@
         "@types/react": "^19.2.17",
         "@types/react-dom": "^19.2.3",
         "@vitejs/plugin-react": "^6.0.4",
-        "oxfmt": "^0.77.0",
+        "oxfmt": "^0.82.0",
         "oxlint": "^1.92.0",
         "oxlint-tsgolint": "^7.0.2006",
         "typescript": "^7.0.2",
