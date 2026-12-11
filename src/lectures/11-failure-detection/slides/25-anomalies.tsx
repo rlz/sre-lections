@@ -27,7 +27,7 @@ function TextBlock({ gridColumn, gridRow, textDark, children }: TextBlockProps) 
     )
 }
 
-export function Lecture11FailureDetectionSlide18Anomalies() {
+export function Lecture11FailureDetectionSlide25Anomalies() {
     const theme = useSlidesTheme()
 
     return (

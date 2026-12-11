@@ -1,7 +1,7 @@
 import { Panel, useSlidesTheme } from 'rlz-web-slides'
 import { LectureContentSlide } from '../../../components/lecture-content-slide'
 import { PanelWithMargin } from '../../../components/PanelWithMargin'
-import illustration from '../assets/19-illustration.jpg'
+import illustration from '../assets/17-illustration.jpg'
 
 interface TextBlockProps {
     gridColumn: string
@@ -27,7 +27,7 @@ function TextBlock({ gridColumn, gridRow, textDark, children }: TextBlockProps) 
     )
 }
 
-export function Lecture11FailureDetectionSlide19InvisibleFailures() {
+export function Lecture11FailureDetectionSlide19HistoricalThresholds() {
     const theme = useSlidesTheme()
 
     return (
@@ -81,18 +81,18 @@ export function Lecture11FailureDetectionSlide19InvisibleFailures() {
                     ]}
                 />
                 <TextBlock gridColumn="1" gridRow="1">
-                    <h1>Сбой может быть незаметен метрикам</h1>
+                    <h1>Порог с учётом истории</h1>
                 </TextBlock>
                 <TextBlock gridColumn="1" gridRow="2">
-                    <p css={{ marginBottom: 0 }}>Запрос может завершиться успешно и быстро, но вернуть неверный результат.</p>
+                    <p css={{ marginBottom: 0 }}>
+                        По нескольким месяцам истории оцениваем обычное поведение показателя для соответствующего времени.
+                    </p>
                 </TextBlock>
                 <TextBlock gridColumn="1" gridRow="3">
-                    <p css={{ marginBottom: 0 }}>Например, сервис расчёта возвращает неправильную сумму без технической ошибки.</p>
+                    <p css={{ marginBottom: 0 }}>Известные сбои исключаем из обучающих данных, чтобы не принять их за норму.</p>
                 </TextBlock>
                 <TextBlock gridColumn="1" gridRow="4" textDark>
-                    <p css={{ marginBottom: 0 }}>
-                        Проверки результата и сообщения пользователей помогают обнаружить такие сбои, но и они могут запаздывать.
-                    </p>
+                    <p css={{ marginBottom: 0 }}>Сравниваем текущие наблюдения с ожидаемыми и выделяем маловероятные отклонения.</p>
                 </TextBlock>
                 <div
                     css={{
@@ -106,7 +106,7 @@ export function Lecture11FailureDetectionSlide19InvisibleFailures() {
                 >
                     <img
                         src={illustration}
-                        alt="Успешный ответ с подозрительной суммой при обычных метриках"
+                        alt="Текущий показатель выходит за пределы ожидаемого диапазона"
                         css={[{ height: '100%', width: 'auto', borderRadius: theme.radius - 16 }, theme.shadows.low]}
                     />
                 </div>

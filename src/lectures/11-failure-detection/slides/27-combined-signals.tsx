@@ -3,7 +3,7 @@ import { LectureContentSlide } from '../../../components/lecture-content-slide'
 import { PanelWithMargin } from '../../../components/PanelWithMargin'
 import illustration from '../assets/20-illustration.jpg'
 
-export function Lecture11FailureDetectionSlide20CombinedSignals() {
+export function Lecture11FailureDetectionSlide27CombinedSignals() {
     const theme = useSlidesTheme()
 
     return (
