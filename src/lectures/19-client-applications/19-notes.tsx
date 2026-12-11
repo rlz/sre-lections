@@ -1,4 +1,4 @@
-export function Lecture18ClientApplicationsNotes() {
+export function Lecture19ClientApplicationsNotes() {
     return (
         <>
             <section>

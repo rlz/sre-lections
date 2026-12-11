@@ -15,7 +15,8 @@ import { lecture14FailureCausesAndTriggers } from './14-failure-causes-and-trigg
 import { lecture15IncidentResponseAndPostmortems } from './15-incident-response-and-postmortems/15-incident-response-and-postmortems'
 import { lecture16Resilience } from './16-resilience/16-resilience'
 import { lecture17TeamProcesses } from './17-team-processes/17-team-processes'
-import { lecture18ClientApplications } from './18-client-applications/18-client-applications'
+import { lecture18DisasterRecoveryAndBusinessContinuity } from './18-disaster-recovery-and-business-continuity/18-disaster-recovery-and-business-continuity'
+import { lecture19ClientApplications } from './19-client-applications/19-client-applications'
 import type { Lecture } from './types'
 
 export type { Lecture } from './types'
@@ -38,7 +39,8 @@ export const lectures: ReadonlyArray<Lecture> = [
     lecture15IncidentResponseAndPostmortems,
     lecture16Resilience,
     lecture17TeamProcesses,
-    lecture18ClientApplications
+    lecture18DisasterRecoveryAndBusinessContinuity,
+    lecture19ClientApplications
 ]
 
 export function findLecture(id: string | undefined) {
