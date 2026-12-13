@@ -7,9 +7,9 @@ import telegramQr from './assets/telegram-sre-pub-qr.svg'
 import { findLecture, lectures, type Lecture } from './lectures'
 import { templateSlides } from './templates'
 
-function lectureIdFromHash() {
-    const match = window.location.hash.match(/^#\/lectures\/([^/]+)$/)
-    return match?.[1]
+function locationFromHash() {
+    const match = window.location.hash.match(/^#\/lectures\/([^/]+)(?:\/(\d+))?$/)
+    return { lectureId: match?.[1], slideNumber: Number(match?.[2]) || 1 }
 }
 
 function CourseHeader() {
@@ -90,11 +90,18 @@ function CourseIndex() {
     )
 }
 
-function LecturePage({ lecture }: { lecture: Lecture }) {
+function LecturePage({ lecture, slideNumber }: { lecture: Lecture; slideNumber: number }) {
     const Notes = lecture.Notes
     const lectureIndex = lectures.indexOf(lecture)
     const previousLecture = lectures[lectureIndex - 1]
     const nextLecture = lectures[lectureIndex + 1]
+    const slideIndex = Math.max(0, Math.min(slideNumber - 1, (lecture.slides?.length ?? 1) - 1))
+
+    useEffect(() => {
+        if (lecture.slides?.length) {
+            window.history.replaceState(null, '', `#/lectures/${lecture.id}/${slideIndex + 1}`)
+        }
+    }, [lecture, slideIndex])
 
     return (
         <article className="lecture-page">
@@ -134,7 +141,12 @@ function LecturePage({ lecture }: { lecture: Lecture }) {
             <div className="lecture-page__content">
                 {lecture.slides && (
                     <section className="lecture-slides" aria-label="Слайды">
-                        <Presentation slides={lecture.slides} controls />
+                        <Presentation
+                            slides={lecture.slides}
+                            initialSlide={slideIndex}
+                            onSlideChange={(index) => window.history.replaceState(null, '', `#/lectures/${lecture.id}/${index + 1}`)}
+                            controls
+                        />
                     </section>
                 )}
 
@@ -147,15 +159,15 @@ function LecturePage({ lecture }: { lecture: Lecture }) {
 }
 
 export function App() {
-    const [lectureId, setLectureId] = useState(lectureIdFromHash)
+    const [location, setLocation] = useState(() => ({ ...locationFromHash(), revision: 0 }))
 
     useEffect(() => {
-        const updateLocation = () => setLectureId(lectureIdFromHash())
+        const updateLocation = () => setLocation((previous) => ({ ...locationFromHash(), revision: previous.revision + 1 }))
         window.addEventListener('hashchange', updateLocation)
         return () => window.removeEventListener('hashchange', updateLocation)
     }, [])
 
-    const lecture = findLecture(lectureId)
+    const lecture = findLecture(location.lectureId)
 
     if (window.location.pathname.replace(/\/$/, '') === '/.templates') {
         return (
@@ -170,7 +182,7 @@ export function App() {
     return (
         <main className="site-shell">
             {lecture ? (
-                <LecturePage lecture={lecture} />
+                <LecturePage key={`${lecture.id}/${location.revision}`} lecture={lecture} slideNumber={location.slideNumber} />
             ) : (
                 <>
                     <CourseHeader />
